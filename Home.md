@@ -7,7 +7,7 @@ I'm experimenting with creating a super basic wiki for this project. This wiki i
 ## :pencil2: [Meeting notes](https://docs.google.com/document/d/1VSxyULQ-_5BjZjyb2gtt46ynuaG0sJJl_1hXKmtGHS0/edit?usp=sharing)
 Because you're in the first few minutes of a Zoom meeting and you don't have time to dig through folders.
 
-## Paper prep:
+## Paper prep
 [V's analysis document](https://docs.google.com/document/d/16Q7tPM6sf6EXJ-POUQbkfH9yzjiFSdYJotMZeRPoKyo/edit?usp=sharing), where you can add research questions, work on the outline, or review the overview of V's results.\
 [V's results document](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=sharing), where V will be slowly writing the draft results section in chunks.
 
