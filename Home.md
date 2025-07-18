@@ -8,8 +8,8 @@ I'm experimenting with creating a super basic wiki for this project. This wiki i
 Because you're in the first few minutes of a Zoom meeting and you don't have time to dig through folders.
 
 ## Paper prep
-[V's analysis document](https://docs.google.com/document/d/16Q7tPM6sf6EXJ-POUQbkfH9yzjiFSdYJotMZeRPoKyo/edit?usp=sharing), where you can add research questions, work on the outline, or review the overview of V's results.\
-[V's results document](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=sharing), where V will be slowly writing the draft results section in chunks.
+[Analysis document](https://docs.google.com/document/d/16Q7tPM6sf6EXJ-POUQbkfH9yzjiFSdYJotMZeRPoKyo/edit?usp=sharing), where you can add research questions, work on the outline, or review the overview of V's results.\
+[Results document](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=sharing), where V will be slowly writing the draft results section in chunks.
 
 ## Other useful links
 [Lessons learned](https://docs.google.com/document/d/1QlAX5GTd7K_0VpeImjjFv3Qnqrh1-JIcEhgbpBV0W_4/edit?usp=sharing) where we can write down things we wish we'd done differently, or things we're glad we did.\
