@@ -4,7 +4,7 @@ I'm experimenting with creating a super basic wiki for this project. This wiki i
 
 # Key documents:
 
-## :pencil2: [Meeting notes](https://docs.google.com/document/d/1VSxyULQ-_5BjZjyb2gtt46ynuaG0sJJl_1hXKmtGHS0/edit?usp=sharing)
+# :pencil2: [Meeting notes](https://docs.google.com/document/d/1VSxyULQ-_5BjZjyb2gtt46ynuaG0sJJl_1hXKmtGHS0/edit?usp=sharing)
 Because you're in the first few minutes of a Zoom meeting and you don't have time to dig through folders.
 
 ## Paper prep
