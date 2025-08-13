@@ -8,8 +8,7 @@ I'm experimenting with creating a super basic wiki for this project. This wiki i
 Because you're in the first few minutes of a Zoom meeting and you don't have time to dig through folders.
 
 ## Paper prep
-[Analysis document](https://docs.google.com/document/d/16Q7tPM6sf6EXJ-POUQbkfH9yzjiFSdYJotMZeRPoKyo/edit?usp=sharing), where you can add research questions, work on the outline, or review the overview of V's results.\
-[Results document](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=sharing), where V will be slowly writing the draft results section in chunks.
+[Manuscript](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=sharing), where V is slowly writing the draft results section in chunks.
 
 ## Other useful links
 [The survey instrument](https://github.com/UC-OSPO-Network/ospo-survey-analysis/blob/main/Official_OSPO_survey_clean.pdf) \
