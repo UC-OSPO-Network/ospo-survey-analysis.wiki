@@ -1,6 +1,6 @@
-I'm experimenting with creating a super basic wiki for this project. This wiki is intended for OSPO Network people who are contributing to the survey project. It's just a landing page for our most important Google Docs.
+This "internal" wiki is intended for OSPO Network people who are contributing to the survey project. It's just a landing page for our most important Google Docs.
 
-# [Here is the Google Drive for this project](https://drive.google.com/drive/folders/1Bb-Xtq4Ya4lEcJcUydn2ciVdPrxRE9l5?usp=sharing)
+# [Here is the Google Drive for this project](https://drive.google.com/drive/folders/1Bb-Xtq4Ya4lEcJcUydn2ciVdPrxRE9l5?usp=drive_link)
 
 # Key documents:
 
@@ -8,7 +8,7 @@ I'm experimenting with creating a super basic wiki for this project. This wiki i
 Because you're in the first few minutes of a Zoom meeting and you don't have time to dig through folders.
 
 ## Paper prep
-[Manuscript](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=sharing), where V is slowly writing the draft results section in chunks.
+[Manuscript](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=drive_link), where V is slowly writing the draft results section in chunks.
 
 ## Other useful links
 * [The survey instrument](https://github.com/UC-OSPO-Network/ospo-survey-analysis/blob/main/Official_OSPO_survey_clean.pdf)
