@@ -11,7 +11,7 @@ Because you're in the first few minutes of a Zoom meeting and you don't have tim
 [Manuscript](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=drive_link), where V is slowly writing the draft results section in chunks.
 
 ## Other useful links
-* [The survey instrument](https://github.com/UC-OSPO-Network/ospo-survey-analysis/blob/main/Official_OSPO_survey_clean.pdf)
+* [The survey instrument](https://drive.google.com/file/d/1Q45sY0ZrWLGZOhx0fqwwVIn0Ldeu0M-Y/view?usp=drive_link)
 * [Lessons learned](https://docs.google.com/document/d/1QlAX5GTd7K_0VpeImjjFv3Qnqrh1-JIcEhgbpBV0W_4/edit?usp=sharing) where we can write down things we wish we'd done differently, or things we're glad we did
 * [Collaboration agreement](https://docs.google.com/document/d/1KEvZq00RTe2b66Jrv7yeneqCFf4rOvo0vHKjs22M0E0/edit?usp=drive_link), for thinking about how we recognize each other and share credit.
 * [Kanban Board](https://github.com/orgs/UC-OSPO-Network/projects/8/views/1) for tracking progress.
