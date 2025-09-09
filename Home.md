@@ -6,8 +6,8 @@ This "internal" wiki is intended for OSPO Network people who are contributing to
 
 ## :pencil2: [Meeting notes](https://docs.google.com/document/d/1VSxyULQ-_5BjZjyb2gtt46ynuaG0sJJl_1hXKmtGHS0/edit?usp=sharing)
 
-## Paper prep
-[Manuscript](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=drive_link), where V is slowly writing the draft results section in chunks.
+## [Manuscript](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=drive_link)
+This is where V is slowly writing the draft results section in chunks.
 
 ## Other useful links
 * [The survey instrument](https://drive.google.com/file/d/1Q45sY0ZrWLGZOhx0fqwwVIn0Ldeu0M-Y/view?usp=drive_link)
