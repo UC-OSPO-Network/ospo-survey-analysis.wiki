@@ -4,7 +4,7 @@ This "internal" wiki is intended for OSPO Network people who are contributing to
 
 # Key documents:
 
-## :pencil2: [Meeting notes](https://docs.google.com/document/d/1VSxyULQ-_5BjZjyb2gtt46ynuaG0sJJl_1hXKmtGHS0/edit?usp=sharing)
+## ✏️  [Meeting notes](https://docs.google.com/document/d/1VSxyULQ-_5BjZjyb2gtt46ynuaG0sJJl_1hXKmtGHS0/edit?usp=sharing)
 
 ## 📄  [Manuscript](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=drive_link)
 This is where V is slowly writing the first draft of the paper.
