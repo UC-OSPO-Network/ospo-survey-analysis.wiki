@@ -6,7 +6,9 @@ This "internal" wiki is intended for OSPO Network people who are contributing to
 
 ## ✏️  [Meeting notes](https://docs.google.com/document/d/1VSxyULQ-_5BjZjyb2gtt46ynuaG0sJJl_1hXKmtGHS0/edit?usp=sharing)
 
-## 📄  [Manuscript](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=drive_link)
+## 📄  [Latest manuscript (v2)](https://docs.google.com/document/d/1zKOGGT6I2lorXQZGIAddwOnT5EmnbH6NjwFqul15Q9U/edit?usp=sharing)
+
+* [Earlier manuscript (v1)](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=drive_link)
 
 ## 📊  [Figures](https://docs.google.com/presentation/d/100P4JJRqWhKzwbR3d8GmCGS8hYiQpkdaxwB6HqJILM8/edit?usp=sharing)
 
