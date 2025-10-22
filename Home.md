@@ -10,7 +10,7 @@ This "internal" wiki is intended for OSPO Network people who are contributing to
 
 * [Earlier manuscript (v1)](https://docs.google.com/document/d/1pLsdSW1Hih8VhBD0zSiZA4C0GVNiV9rDlnvHSU9zd7Q/edit?usp=drive_link)
 
-## Other components of the paper
+# Other components of the paper
 * [Figures](https://docs.google.com/presentation/d/100P4JJRqWhKzwbR3d8GmCGS8hYiQpkdaxwB6HqJILM8/edit?usp=sharing)
 * [Supplementary data](https://docs.google.com/spreadsheets/d/1_51dd52j1TVthZqwz4QtbKTWc2vMi_f8NsEjqqphhEU/edit?usp=sharing)
 * [Supplementary data captions](https://docs.google.com/document/d/1xJZONuZnOkU7rvc_wp3SdW081kpYNNFgHQU-1LA4stA/edit?usp=sharing)
